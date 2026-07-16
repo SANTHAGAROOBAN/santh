@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santhagarooban D — Web Developer</title>
+  <meta name="description" content="Web Developer building enterprise web applications for ManageEngine under Zoho Corporation. Specializing in CMS development, localization, and automation.">
+  <meta name="author" content="Santhagarooban D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Santhagarooban D — Home">SD</a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#stack" class="nav-link">Stack</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#about" class="drawer-link">About</a></li>
+        <li><a href="#experience" class="drawer-link">Experience</a></li>
+        <li><a href="#work" class="drawer-link">Work</a></li>
+        <li><a href="#stack" class="drawer-link">Stack</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════════ HERO ══════════════════════════════════ -->
+    <section class="hero" id="hero" aria-labelledby="hero-name">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-body">
+
+          <div class="hero-badge reveal">
+            <span class="badge-pulse" aria-hidden="true"></span>
+            Open to opportunities
+          </div>
+
+          <h1 class="hero-name reveal" id="hero-name">Santhagarooban D</h1>
+
+          <p class="hero-role reveal">Web Developer</p>
+
+          <p class="hero-context reveal">
+            ManageEngine Webmaster Team &nbsp;·&nbsp;
+            Zoho Corporation &nbsp;·&nbsp;
+            Tamil Nadu, India
+          </p>
+
+          <p class="hero-desc reveal">
+            Building enterprise web infrastructure at scale. Two-plus years shipping
+            production systems for one of the world's largest enterprise software
+            companies — solving real problems through automation and clean engineering.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#work" class="btn btn-primary">View Case Studies</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-rule"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════ ABOUT ═════════════════════════════════ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-anchor">
+            <div class="reveal">
+              <p class="label">About</p>
+              <h2 class="section-title" id="about-title">Enterprise web development at Zoho scale</h2>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="body-text reveal">
+              I'm a Web Developer with over two years of experience building and maintaining
+              enterprise web applications for ManageEngine — one of Zoho Corporation's flagship
+              product suites. My work directly impacts websites used by millions of enterprise
+              customers across global markets.
+            </p>
+            <p class="body-text reveal">
+              My focus spans the full lifecycle of enterprise web operations: CMS-driven content
+              architecture, multilingual site migration, intelligent automation pipelines, and
+              server-side deployment workflows. I approach every problem with an engineering
+              mindset — building systems that are clean, maintainable, and built to last.
+            </p>
+            <p class="body-text reveal">
+              When a manual process costs hours, I automate it. When a migration risks breaking
+              production, I build validation tooling. That instinct for systematic problem-solving
+              is how I approach my work.
+            </p>
+
+            <div class="stats reveal">
+              <div class="stat">
+                <div class="stat-value">
+                  <span class="stat-number" data-target="1500">0</span>
+                  <span class="stat-symbol">+</span>
+                </div>
+                <p class="stat-label">Enterprise pages deployed</p>
+              </div>
+              <div class="stat">
+                <div class="stat-value">
+                  <span class="stat-number" data-target="2">0</span>
+                  <span class="stat-symbol">+</span>
+                </div>
+                <p class="stat-label">Years in production</p>
+              </div>
+              <div class="stat">
+                <div class="stat-value">
+                  <span class="stat-number" data-target="4">0</span>
+                </div>
+                <p class="stat-label">Global regions supported</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════ EXPERIENCE ═════════════════════════════ -->
+    <section class="section section-surface" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <p class="label">Experience</p>
+          <h2 class="section-title" id="exp-title">Where I've worked</h2>
+        </header>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <div class="timeline-identity">
+                  <h3 class="timeline-role">Web Developer</h3>
+                  <p class="timeline-company">
+                    Pinakin InfoTech Pvt Ltd
+                    <span class="timeline-client">· Client: Zoho Corporation</span>
+                  </p>
+                  <p class="timeline-team">ManageEngine Webmaster Team</p>
+                </div>
+                <span class="timeline-period">2024 – Present</span>
+              </div>
+
+              <ul class="timeline-list" aria-label="Responsibilities">
+                <li>Developed, maintained and deployed 1,500+ enterprise web pages across multiple ManageEngine product lines using Drupal and OpenCms.</li>
+                <li>Migrated enterprise websites to Arabic (RTL), Chinese, Vietnamese and Indonesian regional locales, preserving structural and visual fidelity throughout.</li>
+                <li>Built Python automation pipelines powered by the OpenAI API to handle multilingual webpage translation at scale while preserving HTML structure and CMS markup.</li>
+                <li>Engineered a visual regression testing suite using Playwright and Pixelmatch to validate migrated webpages and systematically eliminate manual QA overhead.</li>
+                <li>Managed server-side deployment workflows and coordinated deliverables across multiple ManageEngine product teams simultaneously.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ FEATURED WORK ════════════════════════════ -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <p class="label">Featured Work</p>
+          <h2 class="section-title" id="work-title">Selected case studies</h2>
+          <p class="section-desc">Problems I've solved, systems I've built, outcomes that shipped to production.</p>
+        </header>
+
+        <div class="work-grid">
+
+          <article class="work-card reveal">
+            <div class="work-card-body">
+              <div class="work-top">
+                <span class="work-num" aria-hidden="true">01</span>
+                <div class="work-tags" aria-label="Technologies">
+                  <span class="tag">Drupal</span>
+                  <span class="tag">OpenCms</span>
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+              </div>
+              <h3 class="work-title">Enterprise Website Development</h3>
+              <p class="work-desc">
+                Developed and maintained more than 1,500 enterprise webpages across multiple
+                ManageEngine products. Responsibilities spanned content architecture,
+                component-level development, CMS-based publishing workflows, and coordinated
+                deployment across product teams — all on high-traffic production websites.
+              </p>
+              <div class="work-foot">
+                <span class="work-scope">Production · ManageEngine</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card-body">
+              <div class="work-top">
+                <span class="work-num" aria-hidden="true">02</span>
+                <div class="work-tags" aria-label="Technologies">
+                  <span class="tag">Python</span>
+                  <span class="tag">OpenAI API</span>
+                  <span class="tag">Localization</span>
+                  <span class="tag">Automation</span>
+                </div>
+              </div>
+              <h3 class="work-title">AI-Powered Website Localization</h3>
+              <p class="work-desc">
+                Designed and built a Python automation pipeline using the OpenAI API to translate
+                enterprise webpages into Chinese while preserving HTML structure, inline attributes,
+                and CMS-specific markup. Eliminated the structural corruption risk that manual
+                translation introduces at this scale.
+              </p>
+              <div class="work-foot">
+                <span class="work-scope">Automation · Multilingual</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card-body">
+              <div class="work-top">
+                <span class="work-num" aria-hidden="true">03</span>
+                <div class="work-tags" aria-label="Technologies">
+                  <span class="tag">Playwright</span>
+                  <span class="tag">Pixelmatch</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Automation</span>
+                </div>
+              </div>
+              <h3 class="work-title">Visual Regression Automation</h3>
+              <p class="work-desc">
+                Built an automated webpage comparison system using Playwright for headless rendering
+                and Pixelmatch for pixel-level diff analysis. The tooling validated migrated webpages
+                at scale, surfacing visual regressions that would be impossible to catch manually
+                across 1,500+ pages.
+              </p>
+              <div class="work-foot">
+                <span class="work-scope">QA Automation · Migration</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ TECHNOLOGY STACK ═════════════════════════ -->
+    <section class="section section-surface" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <p class="label">Technology Stack</p>
+          <h2 class="section-title" id="stack-title">Tools I work with</h2>
+        </header>
+
+        <div class="stack-grid">
+
+          <div class="stack-group reveal">
+            <p class="stack-label">Frontend</p>
+            <div class="stack-pills">
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="stack-group reveal">
+            <p class="stack-label">Backend &amp; Scripting</p>
+            <div class="stack-pills">
+              <span class="pill">Python</span>
+              <span class="pill">Bash</span>
+              <span class="pill">Node.js</span>
+            </div>
+          </div>
+
+          <div class="stack-group reveal">
+            <p class="stack-label">CMS Platforms</p>
+            <div class="stack-pills">
+              <span class="pill">Drupal</span>
+              <span class="pill">OpenCms</span>
+            </div>
+          </div>
+
+          <div class="stack-group reveal">
+            <p class="stack-label">Automation &amp; AI</p>
+            <div class="stack-pills">
+              <span class="pill">Playwright</span>
+              <span class="pill">Pixelmatch</span>
+              <span class="pill">OpenAI API</span>
+            </div>
+          </div>
+
+          <div class="stack-group reveal">
+            <p class="stack-label">DevOps &amp; Tooling</p>
+            <div class="stack-pills">
+              <span class="pill">Git</span>
+              <span class="pill">GitHub</span>
+              <span class="pill">SSH</span>
+              <span class="pill">VS Code</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════ PROFESSIONAL HIGHLIGHTS ══════════════════════ -->
+    <section class="section" id="highlights" aria-labelledby="highlights-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <p class="label">Professional Highlights</p>
+          <h2 class="section-title" id="highlights-title">What I bring to the table</h2>
+        </header>
+
+        <div class="highlights-grid">
+
+          <div class="highlight reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2.5"/>
+                <path d="M3 9h18M9 21V9"/>
+              </svg>
+            </div>
+            <h3>Enterprise CMS Development</h3>
+            <p>Deep experience with Drupal and OpenCms in high-stakes production environments. Comfortable with complex content architectures, multi-product publishing workflows, and large-scale page maintenance.</p>
+          </div>
+
+          <div class="highlight reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3>Website Localization</h3>
+            <p>Hands-on experience migrating enterprise sites into Arabic (RTL), Chinese, Vietnamese and Indonesian locales. Understands the engineering challenges localization introduces beyond simple translation.</p>
+          </div>
+
+          <div class="highlight reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Automation Engineering</h3>
+            <p>Built production-grade automation pipelines in Python and Node.js. When a process is repeated more than twice, I build a system to handle it reliably, consistently, and without manual intervention.</p>
+          </div>
+
+          <div class="highlight reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Quality &amp; Validation</h3>
+            <p>Built visual regression testing tooling from scratch. Deeply aware of what breaks in production during large-scale migrations and how to prevent it with systematic, automated validation.</p>
+          </div>
+
+          <div class="highlight reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Cross-functional Collaboration</h3>
+            <p>Coordinated across multiple ManageEngine product teams simultaneously. Experienced in navigating the stakeholder complexity and delivery expectations of a large enterprise organization.</p>
+          </div>
+
+          <div class="highlight reveal">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3>Server-side Operations</h3>
+            <p>Hands-on with deployment workflows, SSH-based server management, and the operational side of keeping enterprise websites running reliably — not just building them, but shipping and maintaining them.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════ CONTACT ══════════════════════════════════ -->
+    <section class="section section-surface" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <div class="reveal">
+              <p class="label">Contact</p>
+              <h2 class="section-title" id="contact-title">Let's work together</h2>
+              <p class="contact-desc">
+                I'm open to roles focused on enterprise web development, automation
+                engineering, or frontend systems. If you're working on something
+                challenging, I'd like to hear about it.
+              </p>
+            </div>
+
+            <ul class="contact-links reveal" aria-label="Contact methods">
+              <li>
+                <a href="mailto:santhagarooban2608@email.com" class="contact-link">
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                      <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="contact-link-type">Email</p>
+                    <p class="contact-link-value">santhagarooban2608@email.com</p>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+917604975922" class="contact-link">
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.53 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.1a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="contact-link-type">Phone</p>
+                    <p class="contact-link-value">+91 76049 75922</p>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/santhagarooban" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="contact-link-type">GitHub</p>
+                    <p class="contact-link-value">github.com/santhagarooban</p>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/santh-d-85b985247" target="_blank" rel="noopener noreferrer" class="contact-link">
+                  <span class="contact-link-icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                      <rect x="2" y="9" width="4" height="12"/>
+                      <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="contact-link-type">LinkedIn</p>
+                    <p class="contact-link-value">linkedin.com/in/santh-d</p>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name">Name</label>
+                  <input type="text" id="cf-name" name="name" placeholder="Your name" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="cf-email">Email</label>
+                  <input type="email" id="cf-email" name="email" placeholder="your@email.com" autocomplete="email" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cf-subject">Subject</label>
+                <input type="text" id="cf-subject" name="subject" placeholder="What's this about?">
+              </div>
+              <div class="form-group">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" placeholder="Tell me about the opportunity or project..." rows="6" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                <span class="submit-text">Send Message</span>
+                <svg class="submit-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-name">Santhagarooban D</p>
+          <p class="footer-sub">Web Developer · Tamil Nadu, India</p>
+        </div>
+        <p class="footer-copy">Built without frameworks · 2024</p>
+        <a href="#hero" class="footer-top" aria-label="Back to top">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="top-btn" id="topBtn" aria-label="Scroll back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
